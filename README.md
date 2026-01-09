@@ -48,11 +48,6 @@ RestaurantBillingSystem/
 
 How to Run
 
-Clone the repository:
-
-git clone https://github.com/yourusername/RestaurantBillingSystem.git
-
-
 Open in Eclipse, IntelliJ, or NetBeans.
 
 Ensure all images are in /Images/.
